@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>작은 휴대폰에서 나갈 때 뜨는 알림</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+body{margin:0}
+a{color:#3E6B4F}a:hover{color:#1F2A24}
+</style>
+</helmet>
+<div style="width: 360px; height: 640px; box-sizing: border-box; overflow: hidden; display: flex; flex-direction: column; background: #F6F3EC; color: #1F2A24; font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif; word-break: keep-all">
+<header style="display: flex; align-items: center; gap: 4px; padding: 16px 12px 8px 8px; flex: none">
+<button type="button" aria-label="채팅방 패널 열기" style="flex: none; width: 48px; height: 48px; padding: 0; border: 0; background: transparent; color: #1F2A24; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"></path></svg></button>
+<div style="display: flex; align-items: center; gap: 8px; font-size: 14px; line-height: 20px"><span style="padding: 2px 8px; border-radius: 6px; background: #3E6B4F; color: #FFFFFF; font-weight: 700">AI</span><span style="font-weight: 500; white-space: nowrap">저장 안 함 · 기억 안 씀</span></div>
+<button type="button" aria-label="새 채팅방 열기" style="margin-left: auto; flex: none; min-width: 48px; min-height: 48px; padding: 0; border: 0; background: transparent; color: #3E6B4F; font: inherit; font-size: 14px; font-weight: 700"><span style="height: 36px; box-sizing: border-box; padding: 0 12px 0 8px; border: 1.5px solid #3E6B4F; border-radius: 18px; background: #FFFFFF; display: flex; align-items: center; gap: 4px; white-space: nowrap"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg>새 채팅방</span></button>
+</header>
+<div style="flex: 1 1 0; min-height: 0; position: relative; display: flex; flex-direction: column">
+<main style="flex: 1 1 0; min-height: 0; display: flex; flex-direction: column">
+<div style="flex: 1 1 0; min-height: 0; overflow-y: auto; scrollbar-width: none; display: flex; flex-direction: column-reverse; "><div style="flex: none; margin-bottom: auto; display: flex; flex-direction: column"><div style="display: flex; flex-direction: column; gap: 12px; padding: 8px 20px 4px"><div style="align-self: flex-end; max-width: 84%; box-sizing: border-box; padding: 12px 16px; border-radius: 18px 18px 4px 18px; background: #DCE7DB; font-size: 16px; line-height: 26px"><p style="margin: 0">퇴근하고 나서 아무하고도 말을 안 했다. 오늘은 그게 편했다.</p></div><div style="align-self: flex-end; margin: -10px 0 -8px"><button type="button" style="min-height: 48px; padding: 0 4px; border: 0; background: transparent; color: #3E6B4F; font: inherit; font-size: 13px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px">안내 다시 보기</button></div><div style="align-self: flex-start; max-width: 88%; "><div style="padding: 12px 16px; border: 1px solid #DDD9CE; border-radius: 18px 18px 18px 4px; background: #FFFFFF; font-size: 16px; line-height: 26px"><div><p style="margin: 0">퇴근한 뒤 아무와도 말하지 않은 시간이 오늘은 편했다고 적으셨어요. 그 시간에 무엇을 하셨나요?</p></div></div><button type="button" aria-label="이 응답 신고하기" style="min-width: 48px; min-height: 48px; padding: 0 8px 0 0; border: 0; background: transparent; color: #55605A; font: inherit; font-size: 13px; line-height: 20px; display: flex; align-items: center; gap: 6px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4M5 4h13l-3 5 3 5H5"></path></svg>이 응답 신고하기</button></div></div></div></div><div style="flex: none; padding: 8px 20px 12px"><div style="box-sizing: border-box; min-height: 56px; padding: 5px 5px 5px 22px; border: 1px solid #77817B; border-radius: 28px; background: #FFFFFF; display: flex; align-items: flex-end; gap: 8px"><div style="flex: 1 1 0; min-width: 0; max-height: 78px; margin: 9px 0"><div role="textbox" aria-multiline="true" aria-label="이어서 쓰기" contenteditable="true" style="outline: none; color: #55605A; font-size: 16px; line-height: 26px">이어서 쓰기</div></div><button type="button" aria-label="보내기" style="flex: none; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 22px; background: #D6DED6; color: #55605A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"></path></svg></button></div></div>
+</main>
+<div style="position: absolute; top: 0; right: 0; bottom: 0; left: 0; padding: 0 20px; background: rgba(31,42,36,0.5); display: flex; align-items: center; justify-content: center"><section role="dialog" aria-labelledby="notice-title" aria-describedby="notice-text" style="width: 100%; box-sizing: border-box; padding: 24px 20px 20px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 8px 24px rgba(31,42,36,0.25)">
+<h2 id="notice-title" style="margin: 0 0 12px; font-size: 18px; line-height: 27px; font-weight: 700">이 대화에서 나갈까요?</h2>
+<p id="notice-text" style="margin: 0 0 20px; font-size: 15px; line-height: 24px">이 앱에 저장되지 않아 다시 볼 수 없어요.</p>
+<div style="display: flex; gap: 8px"><button type="button" style="flex: 1 1 0; min-height: 48px; padding: 0 12px; border-radius: 12px; font: inherit; font-size: 16px; line-height: 24px; font-weight: 700; border: 1px solid #77817B; background: #FFFFFF; color: #1F2A24">취소</button><button type="button" style="flex: 1 1 0; min-height: 48px; padding: 0 12px; border-radius: 12px; font: inherit; font-size: 16px; line-height: 24px; font-weight: 700; border: 1px solid #3E6B4F; background: #3E6B4F; color: #FFFFFF">나가기</button></div>
+</section></div>
+</div>
+<footer style="flex: none; padding: 4px 20px 20px; border-top: 1px solid #DDD9CE">
+<div style="display: flex; align-items: center; font-size: 13px; line-height: 20px; white-space: nowrap"><span>힘들 때 바로 연락할 곳:</span><a href="tel:109" style="min-width: 28px; min-height: 44px; padding: 0 7px; display: inline-flex; align-items: center; justify-content: center; font-weight: 700">109</a><span aria-hidden="true">·</span><a href="tel:15770199" style="min-height: 44px; padding: 0 7px; display: inline-flex; align-items: center; font-weight: 700">1577-0199</a><span aria-hidden="true">·</span><a href="tel:119" style="min-width: 28px; min-height: 44px; padding: 0 7px; display: inline-flex; align-items: center; justify-content: center; font-weight: 700">119</a></div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":360,"height":640}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

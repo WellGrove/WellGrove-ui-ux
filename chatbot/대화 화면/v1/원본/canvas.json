@@ -1,0 +1,415 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-31T00:00:00Z"
+ },
+ "title": "대화 화면 v1",
+ "launch": {
+  "view": "canvas",
+  "page": "talk"
+ },
+ "pages": [
+  {
+   "id": "talk",
+   "name": "대화 화면 v1"
+  }
+ ],
+ "boards": {
+  "TalkSent.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "보낸 직후",
+   "page": "talk"
+  },
+  "TalkWait.dc.html": {
+   "x": 920,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "답을 기다리는 중",
+   "page": "talk"
+  },
+  "TalkFirst.dc.html": {
+   "x": 1840,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "첫 답이 온 뒤",
+   "page": "talk"
+  },
+  "TalkMore.dc.html": {
+   "x": 2760,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "몇 번 주고받은 뒤",
+   "page": "talk"
+  },
+  "TalkTypeOne.dc.html": {
+   "x": 0,
+   "y": 1350,
+   "w": 390,
+   "h": 844,
+   "title": "이어서 쓰는 중, 한 줄",
+   "page": "talk"
+  },
+  "TalkTypeMany.dc.html": {
+   "x": 920,
+   "y": 1350,
+   "w": 390,
+   "h": 844,
+   "title": "이어서 쓰는 중, 여러 줄",
+   "page": "talk"
+  },
+  "TalkWaitType.dc.html": {
+   "x": 1840,
+   "y": 1350,
+   "w": 390,
+   "h": 844,
+   "title": "답을 기다리며 다음 글을 쓴 때",
+   "page": "talk"
+  },
+  "TalkNoSave.dc.html": {
+   "x": 0,
+   "y": 2700,
+   "w": 390,
+   "h": 844,
+   "title": "저장 안 함 대화",
+   "page": "talk"
+  },
+  "TalkNoMemory.dc.html": {
+   "x": 920,
+   "y": 2700,
+   "w": 390,
+   "h": 844,
+   "title": "저장 안 함 · 기억 안 씀 대화",
+   "page": "talk"
+  },
+  "TalkLeave.dc.html": {
+   "x": 1840,
+   "y": 2700,
+   "w": 390,
+   "h": 844,
+   "title": "저장 안 함 대화에서 나갈 때 뜨는 알림",
+   "page": "talk"
+  },
+  "TalkNoSaveFail.dc.html": {
+   "x": 2760,
+   "y": 2700,
+   "w": 390,
+   "h": 844,
+   "title": "저장 안 함에서 내 글을 보내지 못했을 때",
+   "page": "talk"
+  },
+  "TalkAgain.dc.html": {
+   "x": 0,
+   "y": 4050,
+   "w": 390,
+   "h": 844,
+   "title": "다시 연 채팅방",
+   "page": "talk"
+  },
+  "TalkAgainNext.dc.html": {
+   "x": 920,
+   "y": 4050,
+   "w": 390,
+   "h": 844,
+   "title": "다시 연 채팅방에서 이어 쓴 뒤",
+   "page": "talk"
+  },
+  "TalkNoAnswer.dc.html": {
+   "x": 0,
+   "y": 5400,
+   "w": 390,
+   "h": 844,
+   "title": "답을 받지 못했을 때",
+   "page": "talk"
+  },
+  "TalkOffline.dc.html": {
+   "x": 920,
+   "y": 5400,
+   "w": 390,
+   "h": 844,
+   "title": "인터넷이 끊겼을 때",
+   "page": "talk"
+  },
+  "TalkSendFail.dc.html": {
+   "x": 1840,
+   "y": 5400,
+   "w": 390,
+   "h": 844,
+   "title": "내 글을 보내지 못했을 때",
+   "page": "talk"
+  },
+  "TalkSmallFirst.dc.html": {
+   "x": 0,
+   "y": 6750,
+   "w": 360,
+   "h": 640,
+   "title": "작은 휴대폰에서 첫 답이 온 뒤",
+   "page": "talk"
+  },
+  "TalkSmallType.dc.html": {
+   "x": 920,
+   "y": 6750,
+   "w": 360,
+   "h": 640,
+   "title": "작은 휴대폰에서 여러 줄 쓰는 중",
+   "page": "talk"
+  },
+  "TalkSmallLeave.dc.html": {
+   "x": 1840,
+   "y": 6750,
+   "w": 360,
+   "h": 640,
+   "title": "작은 휴대폰에서 나갈 때 뜨는 알림",
+   "page": "talk"
+  }
+ },
+ "order": [
+  "TalkSent.dc.html",
+  "TalkWait.dc.html",
+  "TalkFirst.dc.html",
+  "TalkMore.dc.html",
+  "TalkTypeOne.dc.html",
+  "TalkTypeMany.dc.html",
+  "TalkWaitType.dc.html",
+  "TalkNoSave.dc.html",
+  "TalkNoMemory.dc.html",
+  "TalkLeave.dc.html",
+  "TalkNoSaveFail.dc.html",
+  "TalkAgain.dc.html",
+  "TalkAgainNext.dc.html",
+  "TalkNoAnswer.dc.html",
+  "TalkOffline.dc.html",
+  "TalkSendFail.dc.html",
+  "TalkSmallFirst.dc.html",
+  "TalkSmallType.dc.html",
+  "TalkSmallLeave.dc.html"
+ ],
+ "notes": {
+  "tkt0": {
+   "x": 0,
+   "y": -260,
+   "text": "첫 화면에서 이어지는 흐름",
+   "kind": "title1",
+   "maxW": 3000,
+   "page": "talk"
+  },
+  "nTalkSent": {
+   "x": 430,
+   "y": 0,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "보낸 직후\n\n· 첫 화면의 긴 버튼은 여기서부터 둥근 버튼이다.\n· 맨 위의 모드는 글자로만 보인다. 첫 메시지를 보낸 뒤에는 바꿀 수 없다.\n· 로고 자리에 「새 채팅방」이 있다.",
+   "page": "talk"
+  },
+  "nTalkWait": {
+   "x": 1350,
+   "y": 0,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "답을 기다리는 중\n\n· 사람이 쓰는 것처럼 보이는 점 세 개는 쓰지 않는다.\n· 답은 다 만들어진 뒤 한 번에 나온다.",
+   "page": "talk"
+  },
+  "nTalkFirst": {
+   "x": 2270,
+   "y": 0,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "첫 답이 온 뒤\n\n· 마지막 답에는 「이 응답 신고하기」가 글자까지 보인다.",
+   "page": "talk"
+  },
+  "nTalkMore": {
+   "x": 3190,
+   "y": 0,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "몇 번 주고받은 뒤\n\n· 앞의 답에는 깃발만 보인다.",
+   "page": "talk"
+  },
+  "tkt1": {
+   "x": 0,
+   "y": 1090,
+   "text": "쓰는 중",
+   "kind": "title1",
+   "maxW": 3000,
+   "page": "talk"
+  },
+  "nTalkTypeOne": {
+   "x": 430,
+   "y": 1350,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "한 줄 쓰는 중\n\n· 키보드가 올라오면 연락처 줄이 숨고, 내리면 돌아온다.\n· 글을 써도 버튼은 오른쪽에 둥글게 남는다.",
+   "page": "talk"
+  },
+  "nTalkTypeMany": {
+   "x": 1350,
+   "y": 1350,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "여러 줄 쓰는 중\n\n· 다섯 줄까지 커지고, 그 뒤로는 칸 안에서 밀어 본다.\n· 위기 안내가 들어갈 자리: 숨은 연락처 줄의 자리(53px)가 비어 있다. 더 큰 안내는 앞의 답을 가린다.",
+   "page": "talk"
+  },
+  "nTalkWaitType": {
+   "x": 2270,
+   "y": 1350,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "답을 기다리며 다음 글을 쓴 때\n\n· 글은 쓸 수 있고, 보내기는 답이 온 뒤에 켜진다.",
+   "page": "talk"
+  },
+  "tkt2": {
+   "x": 0,
+   "y": 2440,
+   "text": "저장 안 함과 알림",
+   "kind": "title1",
+   "maxW": 3000,
+   "page": "talk"
+  },
+  "nTalkNoSave": {
+   "x": 430,
+   "y": 2700,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "저장 안 함 대화\n\n· 첫 글 아래의 「안내 다시 보기」로 안내를 다시 읽는다.",
+   "page": "talk"
+  },
+  "nTalkNoMemory": {
+   "x": 1350,
+   "y": 2700,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "저장 안 함 · 기억 안 씀 대화",
+   "page": "talk"
+  },
+  "nTalkLeave": {
+   "x": 2270,
+   "y": 2700,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "나갈 때 뜨는 알림\n\n· 저장 안 함 두 모드에서만 뜬다. 기본 모드에서는 묻지 않는다.\n· 패널에서 다른 채팅방으로 옮길 때도 같은 알림을 쓴다.",
+   "page": "talk"
+  },
+  "nTalkNoSaveFail": {
+   "x": 3190,
+   "y": 2700,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "저장 안 함에서 내 글을 보내지 못했을 때\n\n· 기본 모드와 같다. 채팅방을 나가면 이 글도 사라진다.",
+   "page": "talk"
+  },
+  "tkt3": {
+   "x": 0,
+   "y": 3790,
+   "text": "다시 연 채팅방",
+   "kind": "title1",
+   "maxW": 3000,
+   "page": "talk"
+  },
+  "nTalkAgain": {
+   "x": 430,
+   "y": 4050,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "다시 연 채팅방\n\n· 모드는 기본 모드이고 바꿀 수 없다.\n· 그날의 첫 글 위에 날짜를 둔다.\n· 앱이나 AI가 먼저 말을 걸지 않는다.",
+   "page": "talk"
+  },
+  "nTalkAgainNext": {
+   "x": 1350,
+   "y": 4050,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "다시 연 채팅방에서 이어 쓴 뒤\n\n· 새로 쓴 글 위에 그날의 날짜가 생긴다.",
+   "page": "talk"
+  },
+  "tkt4": {
+   "x": 0,
+   "y": 5140,
+   "text": "답을 받지 못하거나 보내지 못했을 때",
+   "kind": "title1",
+   "maxW": 3000,
+   "page": "talk"
+  },
+  "nTalkNoAnswer": {
+   "x": 430,
+   "y": 5400,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "답을 받지 못했을 때\n\n· 내 글은 보낸 모습 그대로 남는다.\n· 「다시 받기」는 글을 다시 보내지 않고 답만 다시 부른다.",
+   "page": "talk"
+  },
+  "nTalkOffline": {
+   "x": 1350,
+   "y": 5400,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "인터넷이 끊겼을 때\n\n· 쓰던 글은 남고 계속 쓸 수 있다.\n· 연결되면 알림이 사라지고 보내기가 켜진다. 저절로 보내지는 않는다.",
+   "page": "talk"
+  },
+  "nTalkSendFail": {
+   "x": 2270,
+   "y": 5400,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "내 글을 보내지 못했을 때\n\n· 바탕이 빠지고 점선이 된다. 글은 그 자리에 남는다.",
+   "page": "talk"
+  },
+  "tkt5": {
+   "x": 0,
+   "y": 6490,
+   "text": "작은 휴대폰(360×640)",
+   "kind": "title1",
+   "maxW": 3000,
+   "page": "talk"
+  },
+  "nTalkSmallFirst": {
+   "x": 430,
+   "y": 6750,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "작은 휴대폰(360×640), 첫 답이 온 뒤",
+   "page": "talk"
+  },
+  "nTalkSmallType": {
+   "x": 1350,
+   "y": 6750,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "작은 휴대폰, 여러 줄 쓰는 중\n\n· 세 줄까지 커진다.\n· 앞의 답 세 줄이 다 보인다.\n· 위기 안내와 가장 부딪치는 곳이다. 대화에 남은 높이가 178px이다.",
+   "page": "talk"
+  },
+  "nTalkSmallLeave": {
+   "x": 2270,
+   "y": 6750,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "작은 휴대폰, 나갈 때 뜨는 알림\n\n· 가장 긴 모드 이름도 맨 위 한 줄에 들어간다.",
+   "page": "talk"
+  }
+ },
+ "designSystems": []
+}
