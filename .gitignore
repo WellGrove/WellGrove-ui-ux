@@ -1,0 +1,12 @@
+# 키와 환경 변수
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 도구와 OS
+.DS_Store
+.idea/
+.obsidian/
+.claude/settings.local.json
