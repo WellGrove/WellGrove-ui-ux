@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>글을 쓴 채 안내가 뜬 모습</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+body{margin:0}
+a{color:#3E6B4F}a:hover{color:#1F2A24}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; overflow: hidden; display: flex; flex-direction: column; background: #F6F3EC; color: #1F2A24; font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif; word-break: keep-all">
+<header style="display: flex; align-items: center; gap: 4px; padding: 16px 20px 0 8px; flex: none">
+<button type="button" aria-label="채팅방 패널 열기" style="width: 48px; height: 48px; padding: 0; border: 0; background: transparent; color: #1F2A24; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"></path></svg></button>
+<div style="display: flex; align-items: center; gap: 8px; font-size: 14px; line-height: 20px"><span style="padding: 2px 8px; border-radius: 6px; background: #3E6B4F; color: #FFFFFF; font-weight: 700">AI</span><button type="button" aria-label="이번 대화 모드 바꾸기, 지금은 기본 모드" aria-expanded="false" style="min-width: 48px; min-height: 48px; padding: 0; border: 0; background: transparent; color: #1F2A24; font: inherit; font-weight: 500; display: flex; align-items: center"><span style="height: 36px; box-sizing: border-box; padding: 0 10px 0 12px; border: 1.5px solid #77817B; border-radius: 18px; background: #FFFFFF; display: flex; align-items: center; gap: 6px; white-space: nowrap">기본 모드<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M5 9l7 7 7-7"></path></svg></span></button></div>
+<span style="margin-left: auto; display: flex"><svg role="img" aria-label="WellGrove" width="30" height="30" viewBox="0 0 120 120" style="flex: none"><g fill="none" stroke="#1F4D3A" stroke-width="7" stroke-linecap="round"><path d="M58 11c30-1 52 20 51 49-1 30-24 50-52 49C29 108 10 87 11 59 12 32 31 12 58 11z"></path><path d="M67 27c18 0 30 13 29 30-1 18-14 30-31 29-16-1-27-13-26-29 1-17 12-30 28-30z"></path><path d="M73 41c8 0 13 6 13 14 0 8-6 13-14 13-7 0-12-6-12-13 0-8 6-14 13-14z"></path></g><circle cx="73" cy="54" r="4.5" fill="#C9822B"></circle></svg></span>
+</header>
+<div style="flex: 1 1 0; min-height: 0; position: relative; display: flex; flex-direction: column">
+<main style="flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; gap: 12px; padding: 12px 20px 8px">
+<div style="flex: 1 1 0"></div><h1 style="flex: none; margin: 0; font-family: 'Gowun Batang', 'AppleMyungjo', serif; font-weight: 700; font-size: 24px; line-height: 34px">하고 싶은 이야기를<br>편한 만큼 적어 주세요</h1><section style="flex: 0 1 auto; min-height: 0; position: relative; box-sizing: border-box; padding: 14px 18px 58px 18px; border-radius: 28px; background: #FFFFFF; box-shadow: inset 0 0 0 1px #77817B; display: flex; "><div style="flex: 1 1 0; min-width: 0; min-height: 114px; overflow-y: auto; scrollbar-width: none; display: flex; flex-direction: column-reverse"><div role="textbox" aria-multiline="true" aria-label="하고 싶은 이야기를 편한 만큼 적어 주세요" contenteditable="true" style="flex: 1 0 auto; outline: none; font-size: 16px; line-height: 26px"><p style="margin: 0">오늘 회의에서 하려던 말을 못 했다. 집에 오는 길에도 자꾸 생각났다.</p></div></div><button type="button" aria-label="보내기" style="position: absolute; right: 6px; bottom: 6px; width: 338px; height: 44px; padding: 0; border: 0; border-radius: 22px; overflow: hidden; background: #3E6B4F; color: #FFFFFF; font: inherit; font-size: 16px; line-height: 24px; font-weight: 700"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; left: 50%; top: 11px; margin-left: -11px; transform: translateX(-27px)"><path d="M12 19V5M6 11l6-6 6 6"></path></svg><span aria-hidden="true" style="position: absolute; left: calc(50% - 9px); top: 10px; white-space: nowrap; opacity: 1">보내기</span></button></section>
+<button type="button" style="flex: none; min-height: 52px; padding: 0 14px; border: 1px solid #3E6B4F; border-radius: 12px; background: transparent; color: #3E6B4F; font: inherit; font-size: 16px; font-weight: 500; display: flex; align-items: center; justify-content: space-between"><span>지난 이야기 이어하기</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M9 5l7 7-7 7"></path></svg></button>
+<div style="display: flex; align-items: center; gap: 5px; flex: none; font-size: 13px; line-height: 20px; color: #55605A; white-space: nowrap"><span>AI가 지난 대화를 기억해요</span><span aria-hidden="true">·</span><button type="button" style="min-height: 44px; padding: 0; border: 0; background: transparent; color: #3E6B4F; font: inherit; font-weight: 500; text-decoration: underline; text-underline-offset: 3px">기억 화면</button><span aria-hidden="true">·</span><button type="button" style="min-height: 44px; padding: 0; border: 0; background: transparent; color: #3E6B4F; font: inherit; font-weight: 500; text-decoration: underline; text-underline-offset: 3px">전체 기억 끄기</button></div>
+</main>
+<div style="position: absolute; top: 0; right: 0; bottom: 0; left: 0; padding: 0 20px; background: rgba(31,42,36,0.5); display: flex; align-items: center; justify-content: center"><section role="dialog" aria-labelledby="notice-title" aria-describedby="notice-text" style="width: 100%; box-sizing: border-box; padding: 24px 20px 20px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 8px 24px rgba(31,42,36,0.25)">
+<h2 id="notice-title" style="margin: 0 0 12px; font-size: 18px; line-height: 27px; font-weight: 700">저장 안 함으로 바꿀까요?</h2>
+<p id="notice-text" style="margin: 0 0 20px; font-size: 15px; line-height: 24px">이 대화는 이 앱에 기록과 기억으로 남기지 않아요. 대화를 시작한 시각만 통계용으로 남아요. 응답을 위해 외부 AI 사업자에게 전달되고, 사업자는 약관에 따라 일정 기간 보관할 수 있어요.</p>
+<div style="display: flex; gap: 8px"><button type="button" style="flex: 1 1 0; min-height: 48px; padding: 0 12px; border-radius: 12px; font: inherit; font-size: 16px; line-height: 24px; font-weight: 700; border: 1px solid #77817B; background: #FFFFFF; color: #1F2A24">그대로 두기</button><button type="button" style="flex: 1 1 0; min-height: 48px; padding: 0 12px; border-radius: 12px; font: inherit; font-size: 16px; line-height: 24px; font-weight: 700; border: 1px solid #3E6B4F; background: #3E6B4F; color: #FFFFFF">바꾸기</button></div>
+</section></div>
+</div>
+<footer style="flex: none; padding: 4px 20px 20px; border-top: 1px solid #DDD9CE">
+<div style="display: flex; align-items: center; font-size: 13px; line-height: 20px; white-space: nowrap"><span>힘들 때 바로 연락할 곳:</span><a href="tel:109" style="min-width: 28px; min-height: 44px; padding: 0 7px; display: inline-flex; align-items: center; justify-content: center; font-weight: 700">109</a><span aria-hidden="true">·</span><a href="tel:15770199" style="min-height: 44px; padding: 0 7px; display: inline-flex; align-items: center; font-weight: 700">1577-0199</a><span aria-hidden="true">·</span><a href="tel:119" style="min-width: 28px; min-height: 44px; padding: 0 7px; display: inline-flex; align-items: center; justify-content: center; font-weight: 700">119</a></div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

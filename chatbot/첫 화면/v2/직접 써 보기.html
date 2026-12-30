@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src data:">
+<title>길어지는 전송 버튼 시험</title>
+<!-- 제목 글꼴: Gowun Batang(SIL OFL 1.1)에서 안내 문장에 쓰는 글자만 담았다. 아래는 그 글꼴의 저작권 표시와 라이선스 전문이다.
+
+Copyright 2021 The Gowun Batang Project Authors (https://github.com/yangheeryu/Gowun-Batang)
+
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+-->
+<style>
+@font-face{font-family:"Gowun Batang";font-weight:700;src:url(data:font/woff2;base64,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) format("woff2")}
+:root{--k:1;--d:calc(240ms*var(--k));--fade:calc(100ms*var(--k));--ease:cubic-bezier(.22,.61,.36,1);--green:#3E6B4F;--ink:#1F2A24;--sub:#55605A;--line:#77817B}
+*{box-sizing:border-box}
+body{margin:0;background:#DAD9D3;color:var(--ink);font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;-webkit-text-size-adjust:100%}
+.wrap{display:flex;gap:32px;padding:24px;justify-content:center;align-items:flex-start}
+/* 휴대폰 */
+.phone{flex:none;width:390px;height:844px;background:#F6F3EC;display:flex;flex-direction:column;overflow:hidden}
+.phone.small{width:360px;height:640px}
+header{flex:none;display:flex;align-items:center;gap:4px;padding:16px 20px 0 8px}
+.ic{width:48px;height:48px;display:flex;align-items:center;justify-content:center}
+.ai{padding:2px 8px;border-radius:6px;background:var(--green);color:#fff;font-size:14px;line-height:20px;font-weight:700}
+.mode{height:36px;margin-left:4px;padding:0 10px 0 12px;border:1.5px solid var(--line);border-radius:18px;background:#fff;display:flex;align-items:center;gap:6px;font-size:14px;font-weight:500}
+main{flex:1 1 0;min-height:0;display:flex;flex-direction:column;justify-content:flex-end;gap:12px;padding:12px 20px 8px}
+h1{flex:none;margin:0;font-family:"Gowun Batang",serif;font-weight:700;font-size:24px;line-height:34px}
+.res{flex:none;height:52px;padding:0 14px;border:1px solid var(--green);border-radius:12px;color:var(--green);font-weight:500;display:flex;align-items:center;justify-content:space-between}
+.mem{flex:none;height:44px;display:flex;align-items:center;gap:5px;font-size:13px;color:var(--sub);white-space:nowrap}
+.mem u,.call u{color:var(--green);font-weight:500;text-underline-offset:3px}
+.call{flex:none;height:69px;padding:4px 20px 20px;border-top:1px solid #DDD9CE;display:flex;align-items:center;gap:7px;font-size:13px;white-space:nowrap}
+.call u{font-weight:700}
+.kb{flex:none;height:300px;background:#D5D8D3;color:#3F4843;font-size:14px;display:flex;align-items:center;justify-content:center}
+.small .kb{height:260px}
+.typing .res,.typing .mem,.phone:not(.typing) .kb,.noguide h1{display:none}
+.typing .call{height:53px;padding-bottom:4px}
+/* 쓰는 칸: 테두리는 그림자로 그려 굵어져도 글이 밀리지 않는다 */
+.card{flex:none;position:relative;height:186px;border-radius:28px;background:#fff;box-shadow:inset 0 0 0 1px var(--line)}
+.typing .card{box-shadow:inset 0 0 0 2px var(--green)}
+textarea{position:absolute;left:18px;right:18px;top:14px;bottom:58px;width:calc(100% - 36px);height:calc(100% - 72px);margin:0;padding:0;border:0;outline:0;resize:none;background:transparent;color:var(--ink);caret-color:var(--green);font:400 16px/26px "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-y:auto;scrollbar-width:none}
+textarea::-webkit-scrollbar{display:none}
+/* 화살표 색은 섞지 않고 바탕이 반쯤 짙어졌을 때 한 번에 바꾼다. 섞으면 중간에 바탕에 묻혀 사라져 보인다 */
+/* 전송 버튼: 하나의 버튼이 오른쪽 끝을 붙잡고 왼쪽으로 길어진다 */
+.send{position:absolute;right:6px;bottom:6px;width:44px;height:44px;margin:0;padding:0;border:0;border-radius:22px;overflow:hidden;background:#D6DED6;color:var(--sub);font:700 16px/24px "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;cursor:pointer;touch-action:manipulation;
+ transition:width var(--d) var(--ease),background-color var(--fade) linear calc(var(--d) - var(--fade)),color 0s linear calc(var(--d) - var(--fade)*.5)}
+.send:focus-visible{outline:3px solid #8A7550;outline-offset:2px}
+.send svg{position:absolute;left:50%;top:11px;margin-left:-11px;transition:transform var(--d) var(--ease)}
+.send span{position:absolute;left:calc(50% - 9px);top:10px;white-space:nowrap;opacity:0;transition:opacity var(--fade) linear}
+.has .send{width:calc(100% - 12px);background:var(--green);color:#fff;transition:width var(--d) var(--ease),background-color var(--fade) linear,color 0s linear calc(var(--fade)*.5)}
+.has:not(.arrow) .send svg{transform:translateX(-27px)}
+.has:not(.arrow) .send span{opacity:1;transition-delay:calc(var(--d)*.45)}
+.still .send,.still .send svg{transition-property:background-color,color;transition-duration:var(--fade);transition-delay:0s}
+.still .has .send span,.still .send span{transition-delay:0s!important}
+@media (prefers-reduced-motion:reduce){.send,.send svg,.has .send{transition-property:background-color,color!important;transition-delay:0s!important}.send span{transition-delay:0s!important}}
+/* 시험 도구 */
+.tool{width:300px;font-size:14px;line-height:22px}
+.tool h2{margin:0 0 8px;font-size:18px}
+.tool p{margin:0 0 16px}
+fieldset{margin:0 0 16px;padding:0;border:0}
+legend{margin-bottom:6px;padding:0;font-weight:700}
+.tool button{min-height:40px;margin:0 4px 4px 0;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font:inherit;cursor:pointer}
+.tool button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff;font-weight:700}
+#msg{min-height:44px;margin:0;font-weight:700}
+/* 실제 휴대폰에서 열면 화면을 꽉 채우고 진짜 키보드를 쓴다 */
+@media (max-width:520px){.wrap{display:block;padding:0}.phone,.phone.small{width:100%;height:var(--vh,100vh)}.phone .kb{display:none}.tool{width:auto;padding:20px}.size{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="phone" id="phone">
+<header><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></span><span class="ai">AI</span><span class="mode">기본 모드<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9l7 7 7-7"/></svg></span><span style="margin-left:auto;display:flex"><svg role="img" aria-label="WellGrove" width="30" height="30" viewBox="0 0 120 120" style="flex: none"><g fill="none" stroke="#1F4D3A" stroke-width="7" stroke-linecap="round"><path d="M58 11c30-1 52 20 51 49-1 30-24 50-52 49C29 108 10 87 11 59 12 32 31 12 58 11z"></path><path d="M67 27c18 0 30 13 29 30-1 18-14 30-31 29-16-1-27-13-26-29 1-17 12-30 28-30z"></path><path d="M73 41c8 0 13 6 13 14 0 8-6 13-14 13-7 0-12-6-12-13 0-8 6-14 13-14z"></path></g><circle cx="73" cy="54" r="4.5" fill="#C9822B"></circle></svg></span></header>
+<main id="main">
+<h1 id="guide">하고 싶은 이야기를<br>편한 만큼 적어 주세요</h1>
+<div class="card" id="card">
+<textarea id="ta" aria-labelledby="guide" autocomplete="off" spellcheck="false"></textarea>
+<button class="send" id="send" type="button" aria-label="보내기"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg><span aria-hidden="true">보내기</span></button>
+</div>
+<div class="res"><span>지난 이야기 이어하기</span><span aria-hidden="true">›</span></div>
+<div class="mem">AI가 지난 대화를 기억해요 · <u>기억 화면</u> · <u>전체 기억 끄기</u></div>
+</main>
+<div class="call">힘들 때 바로 연락할 곳: <u>109</u> · <u>1577-0199</u> · <u>119</u></div>
+<div class="kb" aria-hidden="true">키보드 자리</div>
+</div>
+<div class="tool">
+<h2>길어지는 전송 버튼 시험</h2>
+<p>쓰는 칸을 누르고 글을 써 보세요. 쓴 글은 저장하거나 보내지 않아요. 보내기 말고 다른 버튼과 전화번호는 눌리지 않아요.</p>
+<fieldset class="size"><legend>휴대폰 크기</legend><button data-g="size" data-v="big" aria-pressed="true">큰 390×844</button><button data-g="size" data-v="small" aria-pressed="false">작은 360×640</button></fieldset>
+<fieldset><legend>움직임 빠르기</legend><button data-g="k" data-v="1" aria-pressed="true">그대로</button><button data-g="k" data-v="4" aria-pressed="false">4배 느리게</button><button data-g="k" data-v="12" aria-pressed="false">12배 느리게</button></fieldset>
+<fieldset><legend>긴 버튼 안</legend><button data-g="label" data-v="text" aria-pressed="true">화살표와 글자</button><button data-g="label" data-v="arrow" aria-pressed="false">화살표만</button></fieldset>
+<fieldset><legend>움직임 줄이기</legend><button data-g="still" data-v="off" aria-pressed="true">끔</button><button data-g="still" data-v="on" aria-pressed="false">켬</button></fieldset>
+<fieldset><legend>글 넣기</legend><button data-fill="long">긴 글 넣기</button><button data-fill="">모두 지우기</button></fieldset>
+<p id="msg" role="status"></p>
+</div>
+</div>
+<script>
+(()=>{
+const $=i=>document.getElementById(i),phone=$("phone"),main=$("main"),card=$("card"),ta=$("ta"),send=$("send"),msg=$("msg");
+const LINE=26,PAD=72,START=186,GUIDE=68+12;
+const LONG="오늘 팀 회의에서 두 주 동안 준비한 자료를 발표했다. 절반도 못 했을 때 팀장님이 시간이 없다며 다음 안건으로 넘어가자고 하셨다. 다들 고개를 끄덕이길래 나도 괜찮은 척 웃고 앉았다.\n\n자리로 돌아와서는 일이 손에 안 잡혔다. 점심도 혼자 먹겠다고 하고 건물 뒤를 두 바퀴 걸었다. 별일 아닌 것 같은데 계속 그 장면이 떠오른다. 내가 말을 너무 길게 했나 싶다가도, 적어도 끝까지는 들어 줄 수 있는 것 아니었나 싶다.\n\n집에 와서 동생한테 말하려다가 그냥 피곤하다고만 했다. 그런데 여기에는 적어 두고 싶었다.";
+// 띄어쓰기, 줄바꿈, 보이지 않는 글자만 있으면 글자가 없는 것으로 본다
+const has=s=>/[^\s\u200B\u200C\u200D\u2060\uFEFF]/.test(s);
+function layout(){
+  const typing=phone.classList.contains("typing"),room=main.clientHeight-20-(typing?0:52+44+24);
+  const top=ta.scrollTop,end=ta.selectionEnd===ta.value.length;
+  ta.style.height="0";const need=ta.scrollHeight;ta.style.height="";
+  const h=Math.min(Math.max(START,need+PAD),room);
+  card.style.height=h+"px";
+  phone.classList.toggle("noguide",room-h<GUIDE);
+  ta.scrollTop=end?ta.scrollHeight:top;
+}
+// input은 한글을 조합하는 중에도 온다. 조합이 끝나기를 기다리지 않는다
+function update(){card.classList.toggle("has",has(ta.value));layout()}
+ta.addEventListener("input",()=>{msg.textContent="";update()});
+ta.addEventListener("focus",()=>{phone.classList.add("typing");layout()});
+ta.addEventListener("blur",()=>{phone.classList.remove("typing");layout()});
+card.addEventListener("click",e=>{if(e.target===card)ta.focus()});
+const keep=e=>e.preventDefault();
+send.addEventListener("mousedown",keep);
+send.addEventListener("click",()=>{
+  if(!has(ta.value)){ta.focus();return}
+  ta.blur();ta.value="";update();msg.textContent="보내기를 눌렀어요. 시험 화면이라 글은 보내지 않고 지웠어요.";
+});
+const set={size:v=>phone.classList.toggle("small",v==="small"),k:v=>document.documentElement.style.setProperty("--k",v),label:v=>card.classList.toggle("arrow",v==="arrow"),still:v=>phone.classList.toggle("still",v==="on")};
+document.querySelectorAll(".tool button").forEach(b=>{
+  b.type="button";b.addEventListener("mousedown",keep);
+  b.addEventListener("click",()=>{
+    if("fill" in b.dataset){ta.value=b.dataset.fill?LONG:"";ta.focus();ta.setSelectionRange(ta.value.length,ta.value.length);msg.textContent="";update();return}
+    document.querySelectorAll(`[data-g=${b.dataset.g}]`).forEach(x=>x.setAttribute("aria-pressed",x===b));
+    set[b.dataset.g](b.dataset.v);layout();
+  });
+});
+const vv=window.visualViewport;
+function fit(){if(vv)document.documentElement.style.setProperty("--vh",vv.height+"px");layout()}
+if(vv)vv.addEventListener("resize",fit);addEventListener("resize",fit);
+update();fit();
+})();
+</script>
+</body>
+</html>

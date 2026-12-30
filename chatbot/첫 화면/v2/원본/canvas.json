@@ -1,0 +1,559 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-31T00:00:00Z"
+ },
+ "title": "첫 화면 v2",
+ "launch": {
+  "view": "canvas",
+  "page": "v2"
+ },
+ "pages": [
+  {
+   "id": "v2",
+   "name": "첫 화면 v2"
+  }
+ ],
+ "boards": {
+  "V2Return.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "처음 열었을 때 (다시 온 날)",
+   "page": "v2"
+  },
+  "V2First.dc.html": {
+   "x": 920,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "첫 방문",
+   "page": "v2"
+  },
+  "V2AllOff.dc.html": {
+   "x": 1840,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "전체 기억을 껐을 때",
+   "page": "v2"
+  },
+  "V2AllOffMenu.dc.html": {
+   "x": 2760,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "전체 기억을 껐을 때 모드 창",
+   "page": "v2"
+  },
+  "V2Menu.dc.html": {
+   "x": 0,
+   "y": 1350,
+   "w": 390,
+   "h": 844,
+   "title": "모드 창을 연 모습",
+   "page": "v2"
+  },
+  "V2Confirm.dc.html": {
+   "x": 920,
+   "y": 1350,
+   "w": 390,
+   "h": 844,
+   "title": "저장 안 함으로 바꿀 때 뜨는 안내",
+   "page": "v2"
+  },
+  "V2NoSave.dc.html": {
+   "x": 1840,
+   "y": 1350,
+   "w": 390,
+   "h": 844,
+   "title": "저장 안 함을 고른 뒤",
+   "page": "v2"
+  },
+  "V2NoMemory.dc.html": {
+   "x": 2760,
+   "y": 1350,
+   "w": 390,
+   "h": 844,
+   "title": "저장 안 함 · 기억 안 씀을 고른 뒤",
+   "page": "v2"
+  },
+  "V2MenuAgain.dc.html": {
+   "x": 3680,
+   "y": 1350,
+   "w": 390,
+   "h": 844,
+   "title": "저장 안 함에서 모드 창을 연 모습",
+   "page": "v2"
+  },
+  "V2KeyboardEmpty.dc.html": {
+   "x": 0,
+   "y": 2700,
+   "w": 390,
+   "h": 844,
+   "title": "쓰기 전, 키보드",
+   "page": "v2"
+  },
+  "V2Writing.dc.html": {
+   "x": 920,
+   "y": 2700,
+   "w": 390,
+   "h": 844,
+   "title": "글을 쓰는 중, 키보드",
+   "page": "v2"
+  },
+  "V2NoSaveWriting.dc.html": {
+   "x": 1840,
+   "y": 2700,
+   "w": 390,
+   "h": 844,
+   "title": "저장 안 함으로 쓰는 중, 키보드",
+   "page": "v2"
+  },
+  "V2Long.dc.html": {
+   "x": 2760,
+   "y": 2700,
+   "w": 390,
+   "h": 844,
+   "title": "길게 쓴 때, 키보드",
+   "page": "v2"
+  },
+  "V2LongDown.dc.html": {
+   "x": 3680,
+   "y": 2700,
+   "w": 390,
+   "h": 844,
+   "title": "길게 쓴 채 키보드를 내린 모습",
+   "page": "v2"
+  },
+  "V2Step1.dc.html": {
+   "x": 0,
+   "y": 4050,
+   "w": 390,
+   "h": 844,
+   "title": "버튼이 변하는 과정 글자 없음",
+   "page": "v2"
+  },
+  "V2Step2.dc.html": {
+   "x": 920,
+   "y": 4050,
+   "w": 390,
+   "h": 844,
+   "title": "버튼이 변하는 과정 첫 글자를 누른 순간",
+   "page": "v2"
+  },
+  "V2Step3.dc.html": {
+   "x": 1840,
+   "y": 4050,
+   "w": 390,
+   "h": 844,
+   "title": "버튼이 변하는 과정 0.05초",
+   "page": "v2"
+  },
+  "V2Step4.dc.html": {
+   "x": 2760,
+   "y": 4050,
+   "w": 390,
+   "h": 844,
+   "title": "버튼이 변하는 과정 0.14초",
+   "page": "v2"
+  },
+  "V2Step5.dc.html": {
+   "x": 3680,
+   "y": 4050,
+   "w": 390,
+   "h": 844,
+   "title": "버튼이 변하는 과정 0.24초, 다 길어짐",
+   "page": "v2"
+  },
+  "V2MenuText.dc.html": {
+   "x": 0,
+   "y": 5400,
+   "w": 390,
+   "h": 844,
+   "title": "글을 쓴 채 모드 창을 연 모습",
+   "page": "v2"
+  },
+  "V2ConfirmText.dc.html": {
+   "x": 920,
+   "y": 5400,
+   "w": 390,
+   "h": 844,
+   "title": "글을 쓴 채 안내가 뜬 모습",
+   "page": "v2"
+  },
+  "V2SmallEmpty.dc.html": {
+   "x": 0,
+   "y": 6750,
+   "w": 360,
+   "h": 640,
+   "title": "작은 휴대폰에서 쓰기 전",
+   "page": "v2"
+  },
+  "V2SmallKeyboardEmpty.dc.html": {
+   "x": 920,
+   "y": 6750,
+   "w": 360,
+   "h": 640,
+   "title": "작은 휴대폰에서 쓰기 전, 키보드",
+   "page": "v2"
+  },
+  "V2SmallConfirm.dc.html": {
+   "x": 1840,
+   "y": 6750,
+   "w": 360,
+   "h": 640,
+   "title": "작은 휴대폰에서 안내가 뜬 모습",
+   "page": "v2"
+  },
+  "V2Small.dc.html": {
+   "x": 2760,
+   "y": 6750,
+   "w": 360,
+   "h": 640,
+   "title": "작은 휴대폰에서 저장 안 함으로 쓰는 중",
+   "page": "v2"
+  },
+  "V2SmallLong.dc.html": {
+   "x": 3680,
+   "y": 6750,
+   "w": 360,
+   "h": 640,
+   "title": "작은 휴대폰에서 길게 쓴 때, 키보드",
+   "page": "v2"
+  },
+  "V2SmallLongDown.dc.html": {
+   "x": 4600,
+   "y": 6750,
+   "w": 360,
+   "h": 640,
+   "title": "작은 휴대폰에서 길게 쓴 채 키보드를 내린 모습",
+   "page": "v2"
+  }
+ },
+ "order": [
+  "V2Return.dc.html",
+  "V2First.dc.html",
+  "V2AllOff.dc.html",
+  "V2AllOffMenu.dc.html",
+  "V2Menu.dc.html",
+  "V2Confirm.dc.html",
+  "V2NoSave.dc.html",
+  "V2NoMemory.dc.html",
+  "V2MenuAgain.dc.html",
+  "V2KeyboardEmpty.dc.html",
+  "V2Writing.dc.html",
+  "V2NoSaveWriting.dc.html",
+  "V2Long.dc.html",
+  "V2LongDown.dc.html",
+  "V2Step1.dc.html",
+  "V2Step2.dc.html",
+  "V2Step3.dc.html",
+  "V2Step4.dc.html",
+  "V2Step5.dc.html",
+  "V2MenuText.dc.html",
+  "V2ConfirmText.dc.html",
+  "V2SmallEmpty.dc.html",
+  "V2SmallKeyboardEmpty.dc.html",
+  "V2SmallConfirm.dc.html",
+  "V2Small.dc.html",
+  "V2SmallLong.dc.html",
+  "V2SmallLongDown.dc.html"
+ ],
+ "notes": {
+  "v2t0": {
+   "x": 0,
+   "y": -260,
+   "text": "여는 때",
+   "kind": "title1",
+   "maxW": 3000,
+   "page": "v2"
+  },
+  "nV2Return": {
+   "x": 430,
+   "y": 0,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "처음 열었을 때\n\n· 쓰는 칸은 186px이다. 안내 문장은 칸 바로 위에 있다.\n· 글자가 없으면 보내기 버튼은 둥글고 흐리다.",
+   "page": "v2"
+  },
+  "nV2First": {
+   "x": 1350,
+   "y": 0,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "첫 방문\n\n· 이어하기는 누를 수 없는 모양이고 「아직 없어요」가 붙는다.",
+   "page": "v2"
+  },
+  "nV2AllOff": {
+   "x": 2270,
+   "y": 0,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "전체 기억을 껐을 때\n\n· 고지가 지금 상태와 다시 켜는 길로 바뀐다.",
+   "page": "v2"
+  },
+  "nV2AllOffMenu": {
+   "x": 3190,
+   "y": 0,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "전체 기억을 껐을 때의 모드 창\n\n· 모드가 둘로 줄어든다.",
+   "page": "v2"
+  },
+  "v2t1": {
+   "x": 0,
+   "y": 1090,
+   "text": "모드를 바꿀 때",
+   "kind": "title1",
+   "maxW": 3000,
+   "page": "v2"
+  },
+  "nV2Menu": {
+   "x": 430,
+   "y": 1350,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "모드 창\n\n· 맨 위 표시 바로 아래에 펼쳐진다. 쓰는 칸과 안내 문장을 가리지 않는다.\n· 모드 창과 안내는 버전 1 그대로다.",
+   "page": "v2"
+  },
+  "nV2Confirm": {
+   "x": 1350,
+   "y": 1350,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "저장 안 함으로 바꿀 때\n\n· 「바꾸기」를 눌러야 모드가 바뀐다.\n· 모드 창과 안내는 버전 1 그대로다.",
+   "page": "v2"
+  },
+  "nV2NoSave": {
+   "x": 2270,
+   "y": 1350,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "저장 안 함\n\n· 모드 이름만 다르다.",
+   "page": "v2"
+  },
+  "nV2NoMemory": {
+   "x": 3190,
+   "y": 1350,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "저장 안 함 · 기억 안 씀\n\n· 기억 고지 앞에 「평소에는」이 붙는다.",
+   "page": "v2"
+  },
+  "nV2MenuAgain": {
+   "x": 4110,
+   "y": 1350,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "저장 안 함에서 모드 창\n\n· 고른 줄에 「안내 다시 보기」가 있다.",
+   "page": "v2"
+  },
+  "v2t2": {
+   "x": 0,
+   "y": 2440,
+   "text": "쓸 때",
+   "kind": "title1",
+   "maxW": 3000,
+   "page": "v2"
+  },
+  "nV2KeyboardEmpty": {
+   "x": 430,
+   "y": 2700,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "쓰기 전\n\n· 흐린 버튼을 누르면 쓰는 칸에 커서가 간다. 보내지는 않는다.",
+   "page": "v2"
+  },
+  "nV2Writing": {
+   "x": 1350,
+   "y": 2700,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "쓰는 중\n\n· 첫 글자에 둥근 버튼이 긴 버튼으로 변한다.\n· 글의 왼쪽과 오른쪽 여백이 18px로 같다.\n· 안내 문장은 남고, 칸이 커져 자리가 없어지면 숨는다.",
+   "page": "v2"
+  },
+  "nV2NoSaveWriting": {
+   "x": 2270,
+   "y": 2700,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "저장 안 함으로 쓰는 중",
+   "page": "v2"
+  },
+  "nV2Long": {
+   "x": 3190,
+   "y": 2700,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "길게 쓴 때\n\n· 다섯째 줄부터 칸이 위로 커진다. 열두 줄이 보인다.",
+   "page": "v2"
+  },
+  "nV2LongDown": {
+   "x": 4110,
+   "y": 2700,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "길게 쓴 채 키보드를 내린 모습 (아직 써 보고 확인할 것)\n\n· 칸은 쓴 글만큼의 높이를 지킨다. 이어하기와 고지는 원래 자리로 돌아온다.\n· 자리가 남으면 안내 문장도 돌아온다.\n· 글이 더 길면 칸은 맨 위 표시 아래까지만 커지고, 그 뒤로는 칸 안에서 밀어 본다.",
+   "page": "v2"
+  },
+  "v2t3": {
+   "x": 0,
+   "y": 3790,
+   "text": "버튼이 변하는 과정",
+   "kind": "title1",
+   "maxW": 3000,
+   "page": "v2"
+  },
+  "nV2Step1": {
+   "x": 430,
+   "y": 4050,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "글자 없음",
+   "page": "v2"
+  },
+  "nV2Step2": {
+   "x": 1350,
+   "y": 4050,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "첫 글자를 누른 순간\n\n· 한글은 첫 자음에서 시작한다.",
+   "page": "v2"
+  },
+  "nV2Step3": {
+   "x": 2270,
+   "y": 4050,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "0.05초\n\n· 오른쪽 끝을 붙잡고 왼쪽으로 길어진다.",
+   "page": "v2"
+  },
+  "nV2Step4": {
+   "x": 3190,
+   "y": 4050,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "0.14초\n\n· 「보내기」가 나타나기 시작한다.",
+   "page": "v2"
+  },
+  "nV2Step5": {
+   "x": 4110,
+   "y": 4050,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "0.24초, 다 길어짐\n\n· 모두 지우면 거꾸로 돌아간다.",
+   "page": "v2"
+  },
+  "v2t4": {
+   "x": 0,
+   "y": 5140,
+   "text": "글을 쓴 채 모드를 바꿀 때",
+   "kind": "title1",
+   "maxW": 3000,
+   "page": "v2"
+  },
+  "nV2MenuText": {
+   "x": 430,
+   "y": 5400,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "글을 쓴 채 모드 창을 연 모습 (아직 써 보고 확인할 것)\n\n· 모드 표시를 누르면 키보드가 내려간다.\n· 쓴 글과 긴 버튼은 그대로 있고, 창이 닫힐 때까지 버튼은 눌리지 않는다.",
+   "page": "v2"
+  },
+  "nV2ConfirmText": {
+   "x": 1350,
+   "y": 5400,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "글을 쓴 채 안내가 뜬 모습 (아직 써 보고 확인할 것)\n\n· 쓴 글은 남아 있지만 안내에 가려 보이지 않는다.\n· 긴 버튼은 어두워진 뒤에 그대로 있다.",
+   "page": "v2"
+  },
+  "v2t5": {
+   "x": 0,
+   "y": 6490,
+   "text": "작은 휴대폰(360×640)",
+   "kind": "title1",
+   "maxW": 3000,
+   "page": "v2"
+  },
+  "nV2SmallEmpty": {
+   "x": 430,
+   "y": 6750,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "작은 휴대폰(360×640), 쓰기 전",
+   "page": "v2"
+  },
+  "nV2SmallKeyboardEmpty": {
+   "x": 1350,
+   "y": 6750,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "작은 휴대폰, 쓰기 전 키보드\n\n· 자리가 모자라 안내 문장이 숨는다. 아직 쓰지 않았는데 빈 칸만 보인다.",
+   "page": "v2"
+  },
+  "nV2SmallConfirm": {
+   "x": 2270,
+   "y": 6750,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "작은 휴대폰, 안내\n\n· 문구가 다 보인다.",
+   "page": "v2"
+  },
+  "nV2Small": {
+   "x": 3190,
+   "y": 6750,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "작은 휴대폰, 저장 안 함으로 쓰는 중",
+   "page": "v2"
+  },
+  "nV2SmallLong": {
+   "x": 4110,
+   "y": 6750,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "작은 휴대폰, 길게 쓴 때\n\n· 여섯 줄이 보인다.",
+   "page": "v2"
+  },
+  "nV2SmallLongDown": {
+   "x": 5030,
+   "y": 6750,
+   "w": 420,
+   "size": "m",
+   "fill": "gray",
+   "text": "작은 휴대폰, 길게 쓴 채 키보드를 내린 모습 (아직 써 보고 확인할 것)\n\n· 칸이 맨 위 표시 아래까지 커지고, 넘치는 글은 칸 안에서 밀어 본다.",
+   "page": "v2"
+  }
+ },
+ "designSystems": []
+}
